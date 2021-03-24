@@ -11,7 +11,7 @@ This install guide will be using Ubuntu 18.04 on a VPS.
 |    264721+    |      1800000      |  
 ***
 ## Control Wallet
-[Download latest wallet](https://github.com/Raptor3um/raptoreum/releases) and make backups of wallet.dat and dumpwallet file before sending any coins to it. Your dump file is main file you should backup and keep it safe offline. Do this before encrypting wallet. Make it a habit to backup your wallet.
+[Download latest wallet](https://github.com/Raptor3um/raptoreum/releases) and make backups of wallet.dat and dumpwallet file before sending any coins to it. Your dump file is main file you should backup and keep it safe offline. You could also use `dumpprivkey "address"` to get private key of that single address. Do this before encrypting wallet. Make it a habit to backup your wallet.
 1. Create 3 new receiving addresses and label them `collateral`,`owner/voting`,`payout`, or something along those lines to easily identify them.
 2. Send exact amount of collateral required(see table above) to the collateral address. _*15 confirmations is required before sending ProTx._
 3. Open up console and enter `smartnode outputs` to get your collateral TxID and output index. Copy and paste the output to a text editor. If no output was returned, then it means you didn't send collateral amount correctly.
