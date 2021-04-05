@@ -80,11 +80,21 @@ cat ~/.raptoreumcore/raptoreum.conf | grep -Po "(?<=externalip=).*"
 
 After issues are resolved you could get the Smartnode back on the network with the ProUpServTx. ProUpServTx is only required if Smartnode was banned.
 ## ProUpServTx
-Provider Update Service Transaction(ProUpServTx) is used to update IP address and to move it off the PoSe ban list and back on the network.
+Provider Update Service Transaction(ProUpServTx) is used to update IP address and to move it off the PoSe ban list and back on the network.  
+This must be done from your control wallet.
 
 Command:
 ```
 protx update_service proTxHash ipAndPort operatorKey(BLS private key)
+```
+
+***
+
+ℹ If you don't like babysitting and have a problem node I have created a script that will set a cron job(every 3 hrs) to execute a script that will check your PoSe penalty score and kill daemon process if score is greater then 0. As always use at own risk.
+
+You will need the proTxHash which you could get that info from your wallet or simply using the smartnode status call if node is running on the server with no issues. Once you have the correct proTxHash enter script below.
+```css
+bash <(curl -s https://gist.githubusercontent.com/dk808/743ab274b54471a0d01303e0d8a7630b/raw/da2e51f6a2b1bda087bdf4a5e37c6e5728235c48/check.sh)
 ```
 
 
