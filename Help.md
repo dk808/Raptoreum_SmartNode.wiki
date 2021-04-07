@@ -94,7 +94,7 @@ protx update_service proTxHash ipAndPort operatorKey(BLS private key)
 
 You will need the proTxHash which you could get that info from your wallet or simply using the smartnode status call if node is running on the server with no issues. Once you have the correct proTxHash enter script below.
 ```css
-bash <(curl -s https://gist.githubusercontent.com/dk808/743ab274b54471a0d01303e0d8a7630b/raw/da2e51f6a2b1bda087bdf4a5e37c6e5728235c48/check.sh)
+bash <(curl -s https://gist.githubusercontent.com/dk808/743ab274b54471a0d01303e0d8a7630b/raw/check.sh)
 ```
 
 
