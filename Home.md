@@ -16,7 +16,7 @@ This install guide will be using Ubuntu 18.04 on a VPS.
 2. Send exact amount of collateral required(see table above) to the collateral address. _*15 confirmations is required before sending ProTx._
 3. Open up console and enter `smartnode outputs` to get your collateral TxID and output index. Copy and paste the output to a text editor. If no output was returned, then it means you didn't send collateral amount correctly.
 ```
-smartnode ouptputs
+smartnode outputs
 {
   "d90e1a6d9cc71fb3144fd6819a2f8406d286058586b0f7cf79cc2544a8b719d3": "1"
 }
